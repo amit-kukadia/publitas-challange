@@ -50,20 +50,7 @@ The built files will be in the `dist` folder. You can serve them with any static
 npx serve dist
 ```
 
-Or use Python's built-in server:
-
-```bash
-cd dist
-python -m http.server 8000
-```
-
 ## Browser Support
 
 Tested and working on:
 - Chrome 120+
-- Firefox 121+
-- Safari 17+
-
-## How It Works
-
-The slider uses a single canvas element to render images. When dragging, the canvas redraws the current image with an offset. Once the drag threshold is exceeded, it switches to the next or previous image.
